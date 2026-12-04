@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Shadab%20Khan&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=IT%20Student%20%7C%20AI%2FML%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Cloud%20Computing&descAlignY=60&descSize=18" alt="Shadab Khan" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Shadab%20Khan&fontSize=54&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=IT%20Student%20%7C%20AI%2FML%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Cloud%20Computing&descAlignY=58&descSize=18" alt="Shadab Khan" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=620&lines=Third-year+B.E.+Information+Technology+student;Exploring+AI%2FML%2C+cybersecurity+and+cloud+computing;Hackathon+builder+%E2%80%94+I+learn+by+shipping+projects" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&repeat=true&width=700&height=40&lines=Third-year+B.E.+Information+Technology+student;Exploring+AI%2FML%2C+cybersecurity+and+cloud+computing;Building+zero-trust+security+for+AI+agents;Hackathon+builder+%E2%80%94+I+learn+by+shipping+projects" alt="Typing SVG" /></a>
 
 </div>
 
@@ -62,6 +62,16 @@ I'm a third-year Information Technology student. I've been exploring different a
 
 ---
 
+## 📈 Contribution activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shadab7621&bg_color=0d1117&color=36BCF7&line=2c5364&point=ffffff&area=true&area_color=2c5364&hide_border=true" alt="Contribution activity graph" />
+
+</div>
+
+---
+
 ## 🌱 Currently
 
 - Building hands-on skills in **AWS**, networking and automation
@@ -71,8 +81,10 @@ I'm a third-year Information Technology student. I've been exploring different a
 
 <div align="center">
 
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&repeat=true&width=520&height=36&lines=Thanks+for+stopping+by!;Let's+build+something+secure." alt="Closing text" /></a>
+
 📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/shadab-khan-407834354/)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer&animation=twinkling" alt="" />
 
 </div>
