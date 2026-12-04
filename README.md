@@ -4,10 +4,6 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=620&lines=Third-year+B.E.+Information+Technology+student;Exploring+AI%2FML%2C+cybersecurity+and+cloud+computing;Hackathon+builder+%E2%80%94+I+learn+by+shipping+projects" alt="Typing SVG" /></a>
 
-<br/>
-
-<a href="https://www.linkedin.com/in/shadab-khan-407834354/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-
 </div>
 
 ---
