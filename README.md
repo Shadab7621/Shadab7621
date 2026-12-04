@@ -7,8 +7,6 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/shadab-khan-407834354/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<img src="https://img.shields.io/badge/B.E.%20IT-RGIT%2C%20Mumbai%20University-2c5364?style=for-the-badge" alt="Education" />
-<img src="https://img.shields.io/badge/CGPA-9.0%20%2F%2010-success?style=for-the-badge" alt="CGPA" />
 
 </div>
 
@@ -16,7 +14,7 @@
 
 ## 👨‍💻 About me
 
-I'm a third-year Information Technology student at **MCT's Rajiv Gandhi Institute of Technology (Mumbai University)**. I've been exploring different areas of technology through hands-on projects and hackathons: **AI/ML**, **cybersecurity** and **cloud computing**, and I'm still exploring more.
+I'm a third-year Information Technology student. I've been exploring different areas of technology through hands-on projects and hackathons: **AI/ML**, **cybersecurity** and **cloud computing**, and I'm still exploring more.
 
 - 🛡️ Built **Aegis Gateway**, an AI-powered zero-trust security proxy for AI agents
 - 🏥 Built an AI-integrated hospital management system as part of a hackathon team
