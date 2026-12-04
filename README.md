@@ -73,7 +73,7 @@ I'm a third-year Information Technology student. I've been exploring different a
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&repeat=true&width=520&height=36&lines=Thanks+for+stopping+by!;Let's+build+something+secure." alt="Closing text" /></a>
 
-📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/shadab-khan-407834354/)
+📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/shadabkhan7621)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer&animation=twinkling" alt="" />
 
