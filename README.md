@@ -62,16 +62,6 @@ I'm a third-year Information Technology student. I've been exploring different a
 
 ---
 
-## 📈 Contribution activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shadab7621&bg_color=0d1117&color=36BCF7&line=2c5364&point=ffffff&area=true&area_color=2c5364&hide_border=true" alt="Contribution activity graph" />
-
-</div>
-
----
-
 ## 🌱 Currently
 
 - Building hands-on skills in **AWS**, networking and automation
