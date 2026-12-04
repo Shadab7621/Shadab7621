@@ -71,6 +71,12 @@ I'm a third-year Information Technology student. I've been exploring different a
 
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shadab7621/Shadab7621/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shadab7621/Shadab7621/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Shadab7621/Shadab7621/output/github-snake.svg" />
+</picture>
+
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&repeat=true&width=520&height=36&lines=Thanks+for+stopping+by!;Let's+build+something+secure." alt="Closing text" /></a>
 
 📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/shadabkhan7621)
